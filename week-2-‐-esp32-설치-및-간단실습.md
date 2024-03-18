@@ -1,10 +1,11 @@
 # ESP 개발환경 설정 및 구축
 1. 아두이노(IDE 2.0) 설치
-
+![스크린샷 2024-03-18 221503](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/695a34a7-a26b-4c2a-83c6-74eaec170e5f)
 설치 중에는 따로 설정할 내용없이 다음 버튼을 계속 누르면 설치가 완료된다.
 
 2. https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json을 파일 -> 기본설정 -> 추가 보드 관리자 URL
 에 붙여넣기 
+
 
 3. 보드매니저에서 ESP32 검색 후 by Espressif Systems 설치 
 
