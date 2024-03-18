@@ -1,16 +1,1 @@
-asd
-asd
-as
-dasd
-asd
-as
-dasd
-asd
-as
-dasd
-asd
-as
-dasd
-asd
-as
-dv
+# 1주차
