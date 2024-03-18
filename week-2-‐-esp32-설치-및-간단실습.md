@@ -11,6 +11,7 @@
 ![스크린샷 2024-03-18 222552](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/4bacbcf5-d78d-4020-a0a8-e7f5e20bc9de)
 
 4. 보드 및 포트 선택 -> DOIT ESP32 DEVKIT V1 선택
+![스크린샷 2024-03-18 222748](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/5d956896-0717-45a0-bdc8-b8ff474e73de)
 
 5. CP210x 드라이버 다운로드
 
