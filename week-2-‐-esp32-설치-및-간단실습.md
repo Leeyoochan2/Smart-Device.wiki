@@ -15,6 +15,9 @@
 
 5. CP210x 드라이버 다운로드
 
+
+CP210x Universal Windows Driver 를 받으면 된다.
+
 6. 장치관리자 -> CP210x 드라이버 업데이트
 
 7. 보드 및 포트 선택 -> COM1 Serial Port (USB) 선택
