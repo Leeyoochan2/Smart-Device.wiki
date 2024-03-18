@@ -14,14 +14,20 @@
 ![스크린샷 2024-03-18 222748](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/5d956896-0717-45a0-bdc8-b8ff474e73de)
 
 5. CP210x 드라이버 다운로드
-
+![스크린샷 2024-03-18 235341](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/edfc8beb-1fbe-4b9f-ad0f-05947079ed97)
 
 CP210x Universal Windows Driver 를 받으면 된다.
 
-6. 장치관리자 -> CP210x 드라이버 업데이트
-
-7. 보드 및 포트 선택 -> COM1 Serial Port (USB) 선택
+6. 드라이버 업데이트 및 보드 및 포트 선택 -> COM1 Serial Port (USB) 선택
+![스크린샷 2024-03-18 232804](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/5170120b-f866-4912-bd66-807ca70936fc)
 
 # ESP32 LED 점멸 실습
+![스크린샷 2024-03-18 235624](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/00a8a1af-94f9-4bd4-b1d9-703cfee485ed)
+
+
+https://github.com/Leeyoochan2/Smart-Device/assets/163286129/88a25024-9311-47a0-88d6-1cb4bb7c895d
+
+
 # 에러 해결
-# 결론
+처음에 보드 선택을 devkit 로 했는데 컴파일 과정에서 계속 오류가 있었고 Module 로 바꾸면서 실행이 되었다. ESP32에 여러 종류가 있다고 들었는데 시행착오 끝에
+다행히 종류와 버전에 맞는 소프트 웨어를 선택해 점멸 실습을 완료해 좀 더 여러가지 방면에서 생각할 수 있었다.
