@@ -8,7 +8,7 @@
 ![스크린샷 2024-03-18 222410](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/3ce3129d-cf68-44d8-a173-edc549359231)
 
 3. 보드매니저에서 ESP32 검색 후 by Espressif Systems 설치 
-
+![스크린샷 2024-03-18 222552](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/4bacbcf5-d78d-4020-a0a8-e7f5e20bc9de)
 
 4. 보드 및 포트 선택 -> DOIT ESP32 DEVKIT V1 선택
 
