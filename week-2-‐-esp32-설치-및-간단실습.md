@@ -1,9 +1,21 @@
-# 아두이노(IDE 2.0) 설치
-
+# ESP 개발환경 설정 및 구축
+1. 아두이노(IDE 2.0) 설치
 
 설치 중에는 따로 설정할 내용없이 다음 버튼을 계속 누르면 설치가 완료된다.
 
+2. https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json을 파일 -> 기본설정 -> 추가 보드 관리자 URL
+에 붙여넣기 
 
-# ESP32를 이용한 LED 점멸 실습
+3. 보드매니저에서 ESP32 검색 후 by Espressif Systems 설치 
+
+4. 보드 및 포트 선택 -> DOIT ESP32 DEVKIT V1 선택
+
+5. CP210x 드라이버 다운로드
+
+6. 장치관리자 -> CP210x 드라이버 업데이트
+
+7. 보드 및 포트 선택 -> COM1 Serial Port (USB) 선택
+
+# ESP32 LED 점멸 실습
 # 에러 해결
 # 결론
