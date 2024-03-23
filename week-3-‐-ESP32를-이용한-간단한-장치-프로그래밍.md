@@ -3,6 +3,7 @@
 # 해상도
 # ESP32 kit 구성품
 ![스크린샷 2024-03-23 172754](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/a6f106a4-ffa1-4396-bece-53040c03d054)
+
 앞으로 ESP32와 ESP32 확장 실드를 결합한 것을 'ESP 보드세트' 라고 할 것이다.
 
 # 실습
@@ -13,6 +14,8 @@
 ![스크린샷 2024-03-23 172857](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/f2e4889b-5ffd-4b48-8a70-67e5e3859c7c)
 
 연결
+
+
 
 ![스크린샷 2024-03-23 171444](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/a0155cc0-8467-40d6-9c75-f1468ae1dbd5)
 
