@@ -60,7 +60,7 @@ https://github.com/Leeyoochan2/Smart-Device/assets/163286129/b237f0ac-dc2d-45d9-
 
 출력확인
 
-위에서 설명한 pwm을 사용한다.
+위에서 설명한 pwm을 적용된다.
 
 
 ## 3. 버튼 모듈을 이용해 LED on/off
