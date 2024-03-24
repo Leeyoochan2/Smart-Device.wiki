@@ -1,6 +1,23 @@
 # 옴의 법칙
+ESP 32도 결국 회로와 밀접한 관련이 있기 때문에 기본적인 옴의 법칙을 알면 도움이 된다.
+
+![스크린샷 2024-03-24 105742](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/57710f06-5b74-4385-a5a1-6a37fc2af90d)
+![스크린샷 2024-03-24 110001](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/01bc80e9-0b77-4389-b6a0-7a9931de035b)
+![스크린샷 2024-03-24 110258](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/2ec8db10-02d7-469d-9bef-372fd7bc99ba)
+![스크린샷 2024-03-24 110408](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/e9f76f77-4d20-4394-b548-098aee18bd2e)
+
+
+
 # pwm이란?
-# 해상도
+마이크로프로세서의 디지털 출력을 통해 아날로그 회로를 제어하는 ​​방식으로 측정, 통신, 전력 제어등의 분야에 활용되는 변환기술
+
+## 장점
+프로세서에서 제어되는 시스템까지의 PWM 신호가 모두 디지털 형식이며 디지털-아날로그 변환이 필요하지 않기 때문에 가변 주파수 드라이브의 효율성이 크게 향상된다는 것이다. 신호를 디지털 형태로 유지함으로써 노이즈의 영향을 최소화할 수 있다. 노이즈가 로직 1을 로직 0으로 변경하거나 로직 0을 로직 1로 변경할 만큼 충분히 강할 때만 노이즈가 디지털 신호에 영향을 미칠 수 있다.
+
+![스크린샷 2024-03-24 104914](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/99eac149-957e-40bf-b2a5-8729d105c38e)
+
+
+
 # ESP32 kit 구성품
 ![스크린샷 2024-03-23 172754](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/a6f106a4-ffa1-4396-bece-53040c03d054)
 
