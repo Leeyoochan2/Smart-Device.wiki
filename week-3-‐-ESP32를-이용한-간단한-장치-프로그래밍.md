@@ -2,9 +2,8 @@
 ESP 32도 결국 회로와 밀접한 관련이 있기 때문에 기본적인 옴의 법칙을 알면 도움이 된다.
 
 ![스크린샷 2024-03-24 105742](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/57710f06-5b74-4385-a5a1-6a37fc2af90d)
-![스크린샷 2024-03-24 110001](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/01bc80e9-0b77-4389-b6a0-7a9931de035b)
-![스크린샷 2024-03-24 110258](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/2ec8db10-02d7-469d-9bef-372fd7bc99ba)
-![스크린샷 2024-03-24 110408](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/e9f76f77-4d20-4394-b548-098aee18bd2e)
+
+![스크린샷 2024-03-26 211104](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/4e34b490-438b-4c55-9d99-4acfbbfbd185)
 
 
 
