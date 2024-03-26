@@ -1,3 +1,8 @@
+# 목차
+* ESP 개발환경 설정 및 구축
+* ESP32 LED 점멸 실습
+* 에러 해결
+
 # ESP 개발환경 설정 및 구축
 ## 1. 아두이노(IDE 2.0) 설치
 ![스크린샷 2024-03-18 221503](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/695a34a7-a26b-4c2a-83c6-74eaec170e5f)
