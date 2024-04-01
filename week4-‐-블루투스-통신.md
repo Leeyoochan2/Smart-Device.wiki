@@ -5,6 +5,25 @@
 ## BLE 방식의 데이터 송수신2
 
 # 블루투스
+## 블루투스의 간단한 역사
+블루투스는 스웨덴의 통신 장비 회사인 에릭슨이 1994년 시작한 무선 기술 연구를 시작으로, 비영리 단체 ‘블루투스 SIG(Special Interest Group)’을 통해 
+1998년 본격적으로 개발됐다.
+
+## 블루투스의 특징
+블루투스는 산업, 과학, 의료용으로 할당된 ISM(Industrial Scientific and Medical) 주파수 대역인 2402~2480MHz 범위에 있는 총 79개의 채널을 사용한다. ISM은 전 세계가 공통적으로 할당된 주파수이기 때문에 전파 사용에 대한 허가를 받을 필요가 없는 영역대이다. 이러한 이유로 시스템간의 전파 간섭이 생길 우려가 있어 블루투스는 주파수 호핑 방식을 취하고 있다. 주파수 호핑이란 많은 수의 채널을 특정 패턴에 따라 빠르게 이동하며 데이터를 조금씩 전송하는 기법이다. 
+즉, 블루투스는 할당된 79개 채널을 1초당 1,600번 호핑해 전파 간섭을 최소화하고 있는 것이다.
+
+## Bluetooth Classic 과 Bluetooth Low Energy(BLE)
+
+![스크린샷 2024-04-02 003349](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/63a409bb-b3a0-4f7a-bbb0-5110492059c5)
+
+## Bluetooth Classic
+Bluetooth 클래식 라디오라고도 한다. Bluetooth 기본 속도/향상된 데이터 속도(BR/EDR)는 2.4GHz 무면허 산업, 과학 및 의료(ISM) 주파수 대역에서 79개 채널을 통해 데이터를 스트리밍하는 저전력 라디오이다. 지점 간 장치 통신 지원, Bluetooth 클래식은 주로 [무선 오디오 스트리밍]을가능하게 하는 데 사용되며 무선 스피커, 헤드폰 및 차량 내 엔터테인먼트 시스템 뒤에 있는 표준 무선 프로토콜이 되었다. Bluetooth 클래식 라디오는 모바일 프린팅을 포함한 데이터 전송 애플리케이션도 사용할 수 있다.
+
+## Bluetooth Low Energy
+Bluetooth 저에너지(LE) 라디오는 매우 낮은 전력 작동을 위해 설계되었다. 2.4GHz 무면허 ISM 주파수 대역에서 40개 이상의 채널을 통해 데이터를 전송하고, Bluetooth LE 라디오는 개발자에게 시장의 고유한 연결 요구 사항을 충족하는 제품을 구축할 수 있는 엄청난 유연성을 제공한다. Bluetooth LE는 여러 통신 을 지원하여 지점에서 방송으로 확장하고, 가장 최근에는 mesh사용 Bluetooth 신뢰할 수 있는 대규모 [장치 네트워크]생성을 지원하는 기술이다. 처음에는 장치 통신 기능으로 알려져 있지만, Bluetooth LE는 또한 높은 정확도의 실내 위치 서비스에 대한 증가하는 수요를 해결하기 위해 장치 포지셔닝 기술로 널리 사용되고 있다. Bluetooth LE에는 이제 한 장치가 다른 장치의 존재, 거리 및 방향을 확인할 수 있는 기능이 포함되어 있다.
+
+
 # 클래식 방식의 데이터 송수신
 클래식 방식으로 데이터를 송수신 하는 과정은 다음과 같다.
 
@@ -14,7 +33,7 @@
 
 순서대로 클릭하면 새로운 창이 열리면서 다음의 코드가 작성되어 있다.
 
-'''
+```
 #include "BluetoothSerial.h"
 
 //#define USE_PIN // Uncomment this to use PIN during pairing. The pin is specified on the line below
@@ -52,6 +71,39 @@ void loop() {
   }
   delay(20);
 }
-'''
+```
+이후 사진처럼 "Serial Bluetooth termianl" 를 설치 후 스마트폰의 블루투스 연결설정을 하면 된다.
+
+![스크린샷 2024-04-02 001522](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/a20d7eb9-bb11-4dad-9f40-99729a7338df)
+
+
+![스크린샷 2024-04-02 001530](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/dc90cfca-c588-474e-b21e-42e0434329fb)
+
+앱 실행 후 사진과 동일한 방식으로 연결을 진행하면 된다.
+![스크린샷 2024-04-02 001549](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/4bef4560-38d0-4138-9a63-5bb04c2c0534)
+
+정상적으로 연결되면 connected 라는 문구를 볼 수 있다.
+
+![스크린샷 2024-04-02 002318](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/b51b0be2-bb45-4705-a834-ad680ce0ff8f)
+
+
+만약 통신이 제대로 안된다면 시리얼 모니터창 오른쪽 끝 데이터 속도를 위의 코드와 동일하게 115200baud로 되어있는지 확인한다.
+![스크린샷 2024-04-01 234125](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/53a7b383-16a5-456f-aedb-0a713cdc3fa5)
+
+
+
+영상으로 보면 다음과 같다.
+
+https://github.com/Leeyoochan2/Smart-Device/assets/163286129/e42816f9-a1a5-4900-98ea-6e07f965f298
+
+
+
+
+
+
+
+
+
+
 
 
