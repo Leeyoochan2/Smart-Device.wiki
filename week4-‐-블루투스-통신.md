@@ -17,10 +17,16 @@
 
 ![스크린샷 2024-04-02 003349](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/63a409bb-b3a0-4f7a-bbb0-5110492059c5)
 
+
+![스크린샷 2024-04-02 004202](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/7752d24e-547b-420c-9214-30814936832d)
+![스크린샷 2024-04-02 004211](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/2b224d4a-dab6-4879-b4b4-760542ccbb95)
+
+
+
 ## Bluetooth Classic
 Bluetooth 클래식 라디오라고도 한다. Bluetooth 기본 속도/향상된 데이터 속도(BR/EDR)는 2.4GHz 무면허 산업, 과학 및 의료(ISM) 주파수 대역에서 79개 채널을 통해 데이터를 스트리밍하는 저전력 라디오이다. 지점 간 장치 통신 지원, Bluetooth 클래식은 주로 [무선 오디오 스트리밍]을가능하게 하는 데 사용되며 무선 스피커, 헤드폰 및 차량 내 엔터테인먼트 시스템 뒤에 있는 표준 무선 프로토콜이 되었다. Bluetooth 클래식 라디오는 모바일 프린팅을 포함한 데이터 전송 애플리케이션도 사용할 수 있다.
 
-## Bluetooth Low Energy
+## Bluetooth Low Energy(BLE)
 Bluetooth 저에너지(LE) 라디오는 매우 낮은 전력 작동을 위해 설계되었다. 2.4GHz 무면허 ISM 주파수 대역에서 40개 이상의 채널을 통해 데이터를 전송하고, Bluetooth LE 라디오는 개발자에게 시장의 고유한 연결 요구 사항을 충족하는 제품을 구축할 수 있는 엄청난 유연성을 제공한다. Bluetooth LE는 여러 통신 을 지원하여 지점에서 방송으로 확장하고, 가장 최근에는 mesh사용 Bluetooth 신뢰할 수 있는 대규모 [장치 네트워크]생성을 지원하는 기술이다. 처음에는 장치 통신 기능으로 알려져 있지만, Bluetooth LE는 또한 높은 정확도의 실내 위치 서비스에 대한 증가하는 수요를 해결하기 위해 장치 포지셔닝 기술로 널리 사용되고 있다. Bluetooth LE에는 이제 한 장치가 다른 장치의 존재, 거리 및 방향을 확인할 수 있는 기능이 포함되어 있다.
 
 
@@ -97,6 +103,7 @@ void loop() {
 https://github.com/Leeyoochan2/Smart-Device/assets/163286129/e42816f9-a1a5-4900-98ea-6e07f965f298
 
 
+## BLE 방식의 데이터 송수신1
 
 
 
