@@ -92,7 +92,6 @@ void loop() {
 
 ![스크린샷 2024-04-02 002318](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/b51b0be2-bb45-4705-a834-ad680ce0ff8f)
 
-
 만약 통신이 제대로 안된다면 시리얼 모니터창 오른쪽 끝 데이터 속도를 위의 코드와 동일하게 115200baud로 되어있는지 확인한다.
 ![스크린샷 2024-04-01 234125](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/53a7b383-16a5-456f-aedb-0a713cdc3fa5)
 
@@ -160,6 +159,11 @@ void loop() {
 ```
 
 출력확인
+
+https://github.com/Leeyoochan2/Smart-Device/assets/163286129/7c14a49a-05ec-412c-bfba-df51f90bb9fc
+
+
+
 
 ## BLE 방식의 데이터 송수신2
 
@@ -264,14 +268,18 @@ void loop() {
 ```
 실행 결과를 "nRF Connect for Mobile”APP을 설치하여 확인해 보자.
 사진의 순서대로 설치하고 설정하면 쉽게 따라할 수 있다.
-![스크린샷 2024-04-02 193805](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/56d3aa85-28b9-4aa6-85bd-93f1579cf791)
 
 
-![스크린샷 2024-04-02 200215](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/f76602b2-9e08-44c6-955e-8f448b1d070c)
+![스크린샷 2024-04-02 201117](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/f86e89d8-d477-4414-9b2f-9d1b1ee23899)
 
-![Screenshot_20240402-194445_nRF Connect](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/02712623-4bbc-4825-889e-e854db92562f)
+RGB LED control을 connect 한다.
+
+![스크린샷 2024-04-02 201448](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/5f86b886-29aa-44ac-9ba6-c62866062a98)
 
 
+![스크린샷 2024-04-02 200719](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/399c3447-8629-4636-91f2-fa01e789cbbd)
 
+![스크린샷 2024-04-02 200820](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/0464095b-a674-4d07-9f44-c92a68e5b717)
 
-
+출력 확인
+![KakaoTalk_20240402_201642783](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/7c30ce81-dae2-43f4-b7cc-e7cddabc0a84)
