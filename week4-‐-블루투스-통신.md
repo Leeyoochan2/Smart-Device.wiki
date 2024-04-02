@@ -282,4 +282,5 @@ RGB LED control을 connect 한다.
 ![스크린샷 2024-04-02 200820](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/0464095b-a674-4d07-9f44-c92a68e5b717)
 
 출력 확인
-![KakaoTalk_20240402_201642783](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/7c30ce81-dae2-43f4-b7cc-e7cddabc0a84)
+
+![스크린샷 2024-04-02 202117](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/68051d82-f7e4-49de-aa04-0c6d70466960)
