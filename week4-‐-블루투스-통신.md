@@ -107,6 +107,9 @@ https://github.com/Leeyoochan2/Smart-Device/assets/163286129/e42816f9-a1a5-4900-
 
 회로 연결 사진
 
+![스크린샷 2024-04-02 202836](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/08e00767-be5a-4f3a-96b1-6e09e1d6019b)
+
+
 
 코드
 ```
