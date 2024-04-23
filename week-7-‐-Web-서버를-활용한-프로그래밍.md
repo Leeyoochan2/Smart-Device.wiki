@@ -7,6 +7,29 @@
 
 ## 강의요약
 
+### 포트
+인터넷 프로토콜 스위트에서 포트(port)는 운영 체제 통신의 종단점이다. 컴퓨터와 컴퓨터 또는 컴퓨터와 다른 장치들(프린터, 마우스 등)을 연결하는 하드웨어 인터페이스를 의미하기도 한다. 이 용어는 하드웨어 장치에도 사용되지만, 소프트웨어에서는 네트워크 서비스나 특정 프로세스를 식별하는 논리 단위이다. 주로 포트를 사용하는 프로토콜은 전송 계층 프로토콜이라 하며, 예를 들어 전송 제어 프로토콜(TCP)와 사용자 데이터그램 프로토콜(UDP)가 있다. 각 포트는 번호로 구별되며 이 번호를 포트 번호라고 한다. 포트 번호는 IP 주소와 함께 쓰여 해당하는 프로토콜에 의해 사용된다.
+
+URI 문법에 의해서 사용 및 표기할 수 있으며, IP 주소와 함께 URL을 표기하는 예는 다음과 같다.
+
+ftp://000.000.000.000:21
+위 표기에서 ftp://는 URI 스킴과 구분 기호를, 000.000.000.000은 IP 주소를 의미하며 : 다음의 21은 포트 번호를 의미한다.
+
+포트 번호를 생략 가능한 경우가 있는데 예를 들면,
+
+http://000.000.000.000
+위와 같은 같은 월드 와이드 웹 URL은 기본적으로 80번 포트를 사용하므로 웹 브라우저는 자동적으로 이를 다음과 같은 의미로 처리한다.
+
+http://000.000.000.000:80
+
+
+## 포트 포워딩
+네트워크에서 특정 포트로 들어오는 트래픽을 다른 포트로 리디렉션하는 프로세스를 뜻한다. 이는 일반적으로 공유 인터넷 연결이나 방화벽 뒤에 있는 사설 네트워크의 장치들이 외부에서 접근할 수 있도록 하는 데 사용된다.
+작동원리는 라우터나 방화벽은 포트 포워딩 규칙을 설정하여 특정 포트로 들어오는 트래픽을 내부 네트워크의 특정 장치로 전송하게 하거나
+외부에서 내부 서비스에 접속하려는 경우, 라우터는 외부에서 들어오는 요청을 내부 서비스가 사용하는 포트로 리디렉션하여 내부 서비스에 접속할 수 있도록 한다.
+
+
+
 ## DHT 온습도 제어 실습1
 
 * 실습 준비물 : ESP32, ESP32 확장실드, DH11 센서모듈
@@ -243,11 +266,11 @@ void loop(){
 
 출력
 
+![스크린샷 2024-04-23 183628](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/71bab2cf-0170-4adf-b44b-070fed2432ef)
 
 
 
-
-시리얼 모니터에 나타난 Ip로 접속해보면 위 사진과 같이 온습도를 보여주는 화면이 출력된다.
+시리얼 모니터에 나타난 Ip(172.20.10.2)로 접속해보면 위 사진과 같이 온습도를 보여주는 화면이 출력된다.
 
 
 작동원리
@@ -391,4 +414,96 @@ https://github.com/Leeyoochan2/Smart-Device/assets/163286129/81e6b578-047f-49e9-
 
 
 시리얼 모니터에 출력된 IP주소를 접속하면 위와 같이 실행됨을 알 수 있다.
+
+## Web 서버를 이용한 내부 LED 점등2
+
+이번에는 웹 서버의 주소 뒤에 명령어를 직접 입력하여 LED를 컨트롤하려고 한다.
+
+코드
+```
+#include <WiFi.h>
+#include <ESPAsyncWebServer.h>
+#include <AsyncTCP.h>
+
+const char* ssid = "yourSSID";          // WiFi 네트워크 이름
+const char* password = "yourPassword";  // WiFi 비밀번호
+
+String output2State = "off";  // GPIO 핀의 초기 상태
+const int output2 = 2;        // GPIO 핀 번호
+
+AsyncWebServer server(80);    // 서버 포트 설정
+
+void handleRoot(AsyncWebServerRequest *request) {
+  String message = "GPIO 2 현재 상태: " + output2State;
+  request->send(200, "text/plain", message);
+}
+
+void handleGpioOn(AsyncWebServerRequest *request) {
+  Serial.println("GPIO 2 ON");
+  output2State = "on";
+  digitalWrite(output2, HIGH);
+  String message = "GPIO 2 변경됨: ON";
+  request->send(200, "text/plain", message);
+}
+
+void handleGpioOff(AsyncWebServerRequest *request) {
+  Serial.println("GPIO 2 OFF");
+  output2State = "off";
+  digitalWrite(output2, LOW);
+  String message = "GPIO 2 변경됨: OFF";
+  request->send(200, "text/plain", message);
+}
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(output2, OUTPUT);
+  digitalWrite(output2, LOW);
+
+  // WiFi에 연결
+  WiFi.begin(ssid, password);
+  Serial.print("WiFi 연결 중");
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  Serial.println("");
+  Serial.println("연결된 WiFi 네트워크: " + String(ssid));
+  Serial.println("IP 주소: " + WiFi.localIP().toString());
+
+  // 루트 경로 설정
+  server.on("/", HTTP_GET, handleRoot);
+
+  // GPIO 핀 ON 설정 경로
+  server.on("/2/on", HTTP_GET, handleGpioOn);
+
+  // GPIO 핀 OFF 설정 경로
+  server.on("/2/off", HTTP_GET, handleGpioOff);
+
+  server.begin();  // 웹 서버 시작
+}
+
+void loop() {
+  // 메인 코드에 특별한 실행 로직이 없는 경우 loop()는 비워둘 수 있습니다.
+}
+```
+출력
+실행 후 시리얼 모니터의 Ip주소로 접속하면 아래의 화면이 출력된다.
+
+![스크린샷 2024-04-23 185708](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/91b5b8c2-bc83-46d6-9e74-703ac99fae22)
+
+
+코드에서 이미 
+```
+  // GPIO 핀 ON 설정 경로
+  server.on("/2/on", HTTP_GET, handleGpioOn);
+
+  // GPIO 핀 OFF 설정 경로
+  server.on("/2/off", HTTP_GET, handleGpioOff);
+```
+처럼 /2/on, /2/off를 주소끝에 입력하면 각각 연동된 함수가 실행되어 보드 내부의 LED를 컨트롤한다.
+
+
+
+https://github.com/Leeyoochan2/Smart-Device/assets/163286129/fc32912b-bd16-4aae-ab98-2949efaeff74
+
 
