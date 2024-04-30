@@ -4,6 +4,10 @@
 ### DDNS
 ### 외부 접속 웹서버
 
+***
+
+
+
 ## 고정 IP 
 고정 IP 주소는 네트워크 장치에 대해 변하지 않는 고정된 인터넷 프로토콜(IP) 주소를 의미한다. 고정 IP 주소를 사용하면 네트워크 장치에 항상 동일한 IP 주소가 할당되므로, 외부에서 항상 해당 장치에 접속할 수 있다. 이는 서버 호스팅, 원격 접속, 네트워크 카메라 및 기타 장치에 유용할 수 있다. 고정 IP 주소는 서비스를 유지하고 네트워크 장치에 대한 접속을 안정화하는 데 도움이 된다.
 
@@ -34,7 +38,8 @@ https://ngrok.com/ 에 로그인하고 "Setup & Installation"메뉴에서 인증
 ngrok tcp 아이피(필자는 172.20.10.2이다.)
 
 
-![스크린샷 2024-04-30 235015](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/7346c4ce-c018-4d2c-9cb0-3cad23110633)
+![스크린샷 2024-05-01 001112](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/fa0ee61e-902a-4664-9ec4-a0f7d73b3155)
+
 
 
 
@@ -42,7 +47,8 @@ ngrok tcp 아이피(필자는 172.20.10.2이다.)
 Fowrwarding에 tcp 주소가 출력된다.
 
 
-![스크린샷 2024-04-30 234923](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/3bbdb006-71b5-48c4-a468-0776de3d216e)
+
+![스크린샷 2024-05-01 001257](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/bd83eb50-1ca5-4e86-a932-15d9807da101)
 
 
 
@@ -50,6 +56,7 @@ Fowrwarding에 tcp 주소가 출력된다.
 tcp:// 는 제외한 주소를 입력하면 다음과 같이 외부에서 접속할 수 있다.
 
 
-![스크린샷 2024-04-30 233951](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/6d4d7535-2b8e-4e34-b570-b31803f5c0e9)
+![스크린샷 2024-05-01 001036](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/d7c141e3-adc8-4694-8f31-bdde19546c94)
+
 
 
