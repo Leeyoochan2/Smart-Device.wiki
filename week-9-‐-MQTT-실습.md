@@ -22,8 +22,45 @@ MQTT 브로커는 여러 클라이언트 간의 메시지를 조정하는 백엔
 
 ### MQTT 와HTTP 비교
 
+![스크린샷 2024-05-14 222130](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/3c8e00a1-cc9e-479d-b4f5-bd9c392299bf)
+![스크린샷 2024-05-14 222145](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/d747205e-537e-4a89-aa0a-0455ed3015b8)
+
+
 # 실습
 ### 초음파 센서 거리측정
+
+## 구성
+
+![스크린샷 2024-05-14 222323](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/bd78b077-6889-4544-833d-5393143a04d3)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### 초음파 센서 값 Publish
 ### 능동 부저 제어
 ### 능동 부저 Subscriber
