@@ -187,9 +187,27 @@ float readUltrasonicSensor() {
   return distance;
 }
 ```
+## 연결
+![스크린샷 2024-05-14 223446](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/bffbb768-4f84-48b3-b962-a6eb9f9c1376)
+
+연결 확인 후 앱 설치 및 이하의 과정 사진첨부 
 
 
+![스크린샷 2024-05-14 231102](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/587ee941-3565-4680-aa6b-d6ef8af7d701)
 
+connection 설정 후 생성한 connection 들어가고 위와같이 작성한다. 
+
+![스크린샷 2024-05-14 231124](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/cc88fd7c-1d14-45d5-b8db-345973517d88)
+panel을 추가하고 
+> >     
+필드		값
+
+Panel Name		초음파센서값
+
+Topic		user1/esp32/ultra
+
+Max visible Line		1
+으로 작성 후에
 
 
 
@@ -217,3 +235,7 @@ float readUltrasonicSensor() {
 ### 초음파 센서 값 Publish
 ### 능동 부저 제어
 ### 능동 부저 Subscriber
+
+
+
+
