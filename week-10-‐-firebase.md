@@ -464,17 +464,19 @@ return dateTime;
 
 ![스크린샷 2024-05-21 235432](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/dc02b83d-da83-4f99-a27d-1d598b17c7d6)
 
-
+다음 명령어를 실핼하여 Firebase 프로젝트 리스트를 확인
 
 ![스크린샷 2024-05-21 235450](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/e68a2a98-fcf8-410b-a172-b691d9e65bcf)
 
+다음 명령어를 실행하여 프로젝트 및 hostiong 설정을 진행.
 
 ![스크린샷 2024-05-21 235501](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/3563a3d8-effe-4975-b017-622a7905de9f)
 
+index.html을 c or d 폴더로 복사
 
 ![스크린샷 2024-05-21 235510](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/3334ebd1-4186-4903-adb7-da7fc8206c9f)
 
-
+명령어를 사용하여 웹 앱 호스팅을 시작
 
 ![스크린샷 2024-05-21 235518](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/d9d41f7a-c5c2-4239-ae41-1cdd09749292)
 
