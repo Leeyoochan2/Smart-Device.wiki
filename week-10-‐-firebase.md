@@ -287,6 +287,10 @@ void loop() {
 
 https://github.com/Leeyoochan2/Smart-Device/assets/163286129/26f97577-aa7f-4a4f-8ad8-09300f14cb4b
 
+
+![스크린샷 2024-05-20 232606](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/b51f008a-e859-4e20-a6dd-752cd77fb9da)
+
+
 # 실습 3 - 빛 센서 값 변화량 실시간 표시 앱
 
 * "</>" 아이콘을 클릭 후에 웹 닉네임에 "Light-Sensor-Web-App" 작성
