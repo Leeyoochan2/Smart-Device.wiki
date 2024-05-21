@@ -1,10 +1,10 @@
 # 목차
-## firebase 프로젝트 만들기
-## firebase 설정
-## 실습 1
-## 실습 2
-## 실습 3
-## 실습 4
+### firebase 프로젝트 만들기
+### firebase 설정
+### 실습 1
+### 실습 2
+### 실습 3 - 빛 센서 값 변화량 실시간 표시 앱
+### 실습 4 - 웹사이트 호스팅
 
 # firebase 프로젝트 만들기
 
@@ -288,6 +288,7 @@ void loop() {
 https://github.com/Leeyoochan2/Smart-Device/assets/163286129/26f97577-aa7f-4a4f-8ad8-09300f14cb4b
 
 # 실습 3 - 빛 센서 값 변화량 실시간 표시 앱
+
 * "</>" 아이콘을 클릭 후에 웹 닉네임에 "Light-Sensor-Web-App" 작성
 * <script> 태그 사용으로 클릭 후 아래의 사진의 코드를 복사하기
 
@@ -472,15 +473,18 @@ return dateTime;
 
 ![스크린샷 2024-05-21 235501](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/3563a3d8-effe-4975-b017-622a7905de9f)
 
-index.html을 c or d 폴더로 복사
-
 ![스크린샷 2024-05-21 235510](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/3334ebd1-4186-4903-adb7-da7fc8206c9f)
 
-명령어를 사용하여 웹 앱 호스팅을 시작
+index.html을 c or d 폴더로 복사
 
 ![스크린샷 2024-05-21 235518](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/d9d41f7a-c5c2-4239-ae41-1cdd09749292)
 
+명령어를 사용하여 웹 앱 호스팅을 시작
 
+![스크린샷 2024-05-21 234811](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/6854185d-9235-4228-8d3f-42b22e7b4914)
+
+## 출력
+코드 수정중(추후 결과 업로드 예정)
 
 
 
