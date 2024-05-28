@@ -1,7 +1,34 @@
 # 목차
+### NTP
 ### 아두이노 클라우드 실습
 ### NTP 서버 활용 실습 1
 ### NTP 서버 활용 실습 2
+
+# NTP
+* What is Network Time Protocol (NTP)?
+> Network Time Protocol (NTP) is an internet protocol used to synchronize with
+ computer clock time sources in a network. It belongs to and is one of the oldest parts 
+of the TCP/IP suite. The term NTP applies to both the protocol and the client-server programs
+ that run on computers.
+
+* How does NTP work?
+> The following three steps are involved in the NTP time synchronization process:
+
+1. The NTP client initiates a time-request exchange with the NTP server.
+2. The client is then able to calculate the link delay and its local offset and adjust its local clock to match the clock at the server's computer.
+3. As a rule, six exchanges over a period of about five to 10 minutes are required to initially set the clock.
+Once synchronized, the client updates the clock about once every 10 minutes, usually requiring only a single message exchange, in addition to client-server synchronization.
+ This transaction occurs via User Datagram Protocol (UDP) on port 123. NTP also supports broadcast synchronization of peer computer clocks.
+
+
+* What are stratum levels? 
+> Degrees of separation from the UTC source are defined as strata. The various strata include the following:
+
+* Stratum 0. A reference clock receives true time from a dedicated transmitter or satellite navigation system. It is categorized as stratum 0.
+* Stratum 1. A device is directly linked to the reference clock. 
+* Stratum 2. A device receives its time from a stratum 1 computer.
+* Stratum 3. A device receives its time from a stratum 2 computer.
+
 
 # 아두이노 클라우드 실습
 
@@ -109,6 +136,7 @@ void onLedStateChange()  {
 
 * 출력 
 
+
 https://github.com/Leeyoochan2/Smart-Device/assets/163286129/6aa6f363-20f6-4b6c-a6b4-b9173a3de20d
 
 
@@ -173,6 +201,8 @@ display.println("Hello, World!");
 ```
 
 * 출력
+
+
 ![KakaoTalk_20240522_235828771](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/65ef1737-121b-4683-b827-3133ca8e2e71)
 
 # NTP 서버 활용 실습 2
@@ -294,6 +324,7 @@ void loop() {
 ```
 
 * 출력
+
 
 ![KakaoTalk_20240522_235828771_01](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/97ec953b-9945-4393-abfc-d3fd6700af55)
 
