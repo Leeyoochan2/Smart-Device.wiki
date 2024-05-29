@@ -162,11 +162,8 @@ void loop() {
 
 # 공공데이터 활용 실습2 
 
-* 하드웨어 구성
-실습 1과 동일
-
 * 코드
-* const char* apiKey = " " 부분을 좀전에 저장했던 Encoding key로 붙여넣기 해야한다.
+>  const char* apiKey = " " 부분을 좀전에 저장했던 Encoding key로 붙여넣기 해야한다.
 ```
 #include <Wire.h>
 #include <Adafruit_GFX.h>
