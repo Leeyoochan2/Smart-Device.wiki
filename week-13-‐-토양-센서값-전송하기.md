@@ -264,4 +264,7 @@ bool update_access_token() {
 ```
 * 출력
 
+![KakaoTalk_20240611_232200533](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/e49966c7-6ce0-41f2-97cc-7a32b979cfd0)
+
+위와같이 카카오톡으로 토양 센서값을 받을 수 있다.
 
