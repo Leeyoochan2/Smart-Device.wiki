@@ -67,8 +67,16 @@ Rekognition: 이미지 및 비디오 분석 서비스를 제공합니다.
 # JSON활용 실습
 
 
+* 코드
+```
+코드 붙여넣기
+```
 
+* 출력
 
+![스크린샷 2024-06-18 231613](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/7c488664-d749-4216-b3ac-917ce2b7e2ae)
+
+JSON문자열의 데이터를 파싱하여 출력된 것을 알 수 있다.
 
 
 
