@@ -65,32 +65,34 @@ delay(1000);
 
 ![스크린샷 2024-06-05 171420](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/65a7c781-d84a-4932-8538-4a7f3d5cd9f4)
 
-* 윈도우즈 cmd창을 열어 명령 프롬프트에 아래 명령어를 입력해 줍니다.
+* 윈도우즈 cmd창을 열어 명령 프롬프트에 아래 명령어를 입력해 준다.
 
+![스크린샷 2024-06-05 175203](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/04b7d01b-22d8-4abb-bb86-1f0ac29e407a)
 
+* 혹은 아래와같이 파이썬으로 작업해도 같은 정보를 얻을 수 있다.
 
+![스크린샷 2024-06-10 130404](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/97478ccf-92e4-40b6-bc13-342f148632b4)
 
+* 파이썬코드
+```
+import requests
+import json
+url = 'https://kauth.kakao.com/oauth/token'
+client_id = 'REST API KEY'
+redirect_uri = 'https://www.example.com/oauth'
+code = 'AUTHORIZATION CODE'
+data = {
+'grant_type':'authorization_code',
+'client_id':client_id,
+'redirect_uri':redirect_uri,
+'code': code,
+}
+response = requests.post(url, data=data)
+tokens = response.json()
+print(tokens)
+```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-* 코드
+* 실습코드
 ```
 #include <WiFi.h>
 #include <HTTPClient.h>
