@@ -487,7 +487,8 @@ index.html을 c or d 폴더로 복사
 ![스크린샷 2024-05-21 234811](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/6854185d-9235-4228-8d3f-42b22e7b4914)
 
 ## 출력
-코드 수정중(추후 결과 업로드 예정)
+
+![스크린샷 2024-06-19 143953](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/51cdeb3b-7573-4dbc-a4f1-a76fef4995bf)
 
 
 
