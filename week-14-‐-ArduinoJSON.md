@@ -406,7 +406,22 @@ bool update_access_token() {
   http.end();
   return retVal;
 }
-
 ```
+* 위의 코드에서 api key, access token 값들은 토양센서 실습에서 미리 알아낸 값이다.
+const String rest_api_key = "6d9fe2fd1874d959ba24c2ff4867e971"; 
+String access_token = "5g9fG_XcxoxvQgf4TKfPMBYuqmn5gL2mAAAAAQo9dBEAAAGP55Ou9LZbzBbpXusm";
+String refresh_token = "rUk9tdwM40xVpqX4Ul1e5K7WUYSTcftEAAAAAgo9dBEAAAGP55Ou77ZbzBbpXusm";
+
+* 출력
+
+![KakaoTalk_20240619_140907597](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/503e3f98-3a85-4702-9610-c086fcb4c88f)
+
+* 위의 코드에서는 시간 간격이 1시간으로 되어있어 코드를 조금 수정해 짧은 간격으로 출력을 할 수도 있다.
+* 아래는 수정할 코드(자신이 원하는 시간 간격에 맞춰 수정하면 된다.)
+```
+#define MsgSendInterval 3600  // 60 * 60 초, 즉 한시간 간격으로 전송
+long timeout = 3600;          //시간을 초로 나타냄
+```
+
 
 
