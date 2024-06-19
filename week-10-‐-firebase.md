@@ -455,10 +455,9 @@ return dateTime;
 ```
 
 # 출력
-![스크린샷 2024-05-21 234031](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/22413c59-9192-4c3a-9f5f-c85cd666a383)
 
+![스크린샷 2024-05-21 235038](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/05b3130a-073e-4d44-8190-372c6105497d)
 
-실패(추후 수정 예정)
 
 # 실습 4 - 웹사이트 호스팅
 
