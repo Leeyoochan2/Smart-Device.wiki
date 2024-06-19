@@ -65,6 +65,29 @@ SageMaker: 머신 러닝 모델을 쉽게 구축, 학습, 배포할 수 있는 �
 Rekognition: 이미지 및 비디오 분석 서비스를 제공합니다.
 
 # JSON활용 실습1
+* Arduinojson by Benoit Blanchon 라이브러리 설치
+
+![스크린샷 2024-06-19 144622](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/ac59c4d0-e438-4a24-b909-5813b84a1e5e)
+
+* 버퍼 사이즈 계산을 위해 다음의 링크로 접속. https://arduinojson.org/v6/assistant/#/step1
+* 그림과 같이 Processor와 Mode, Input type 설정
+
+![스크린샷 2024-06-19 144631](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/66d04212-bdc9-44fe-b085-a85b98c1b7b3)
+
+* 아래 코드를 복사 및 붙여넣기
+```
+"token_type":"bearer",
+"access_token":"c281d73b097",
+"expires_in":43199,
+"refresh_token":"0a0c90af08f",
+"refresh_token_expires_in":5184000,
+"scope":"account_email profile"
+```
+![스크린샷 2024-06-19 144939](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/9453d948-05aa-45e2-8405-14083f1e90dc)
+
+* recommended buffer size 체크
+
+![스크린샷 2024-06-19 145056](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/bcf6c2c5-f5c0-471a-a33b-fe66070d2481)
 
 
 * 코드
@@ -127,7 +150,11 @@ JSON문자열의 데이터를 파싱하여 출력된 것을 알 수 있다.
 
 
 # 실습 2
+* 실습1과 같이 https://arduinojson.org/v6/assistant/#/step1 에 들어가 configuration 을 아래와 같이 설정
 
+![스크린샷 2024-06-19 145445](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/17644cb3-0853-4155-8bd8-da1ce1376172)
+
+* 
 * 코드
 ```
 #include <ArduinoJson.h>
