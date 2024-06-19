@@ -408,9 +408,11 @@ bool update_access_token() {
 }
 ```
 * 위의 코드에서 api key, access token 값들은 토양센서 실습에서 미리 알아낸 값이다.
+```
 const String rest_api_key = "6d9fe2fd1874d959ba24c2ff4867e971"; 
 String access_token = "5g9fG_XcxoxvQgf4TKfPMBYuqmn5gL2mAAAAAQo9dBEAAAGP55Ou9LZbzBbpXusm";
 String refresh_token = "rUk9tdwM40xVpqX4Ul1e5K7WUYSTcftEAAAAAgo9dBEAAAGP55Ou77ZbzBbpXusm";
+```
 
 * 출력
 
