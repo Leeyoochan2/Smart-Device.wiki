@@ -30,9 +30,9 @@ Node-RED(노드 레드)는 하드웨어 장치들, API, 온라인 서비스를 �
 
 # NODE-RED 설치와 실행
 * Node RED를 사용하기 위해 Node js를 우선적으로 설치(https://nodejs.org/en)
-* 설치 후 cmd 창에서 npm install -g --unsafe-perm node-red 입력
-* 입력 후 npm install node-red-dashboard 추가입력
-* 마지막으로 node-red 입력
+* 설치 후 cmd 창에서 ```npm install -g --unsafe-perm node-red``` 입력
+* 입력 후 ```npm install node-red-dashboard``` 추가입력
+* 마지막으로 ```node-red``` 입력
 * 아래 스크린샷은 위의 과정을 정상적으로 수행했을 때 나오는 사진
 
 ![스크린샷 2024-06-25 181055](https://github.com/Leeyoochan2/Smart-Device/assets/163286129/2b1a1f42-859c-4886-ae50-b088f2f4d453)
